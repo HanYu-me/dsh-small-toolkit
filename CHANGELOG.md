@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1 — 2026-12-18
+
+- Supported DSH versions are declared in `engines.dsh` (`>=0.1.1-rc.2 <0.4.0-0`), the field DSH checks. The range used to sit under `dsh.engines`, which DSH does not read, so it had no effect. Checked against DSH 0.3.0-rc.4: the plugin loads and its DSH APIs are unchanged.
+
 ## 0.6.0 — 2026-11-23
 
 - Keep awake: a new switch 「允许息屏和锁屏」 (`keepAwake.allowDisplaySleep`, off by default). On, caffeinate runs with `-i` only: the display sleeps and the screen locks as System Settings say, while the system stays awake and tasks keep running behind the lock. Off, it keeps `-di` as before (the display stays on, so the screensaver and the automatic lock never start). The switch is live: caffeinate restarts with the other flags within a few seconds; it is greyed out while 保持亮屏 is off.
